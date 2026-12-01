@@ -4,36 +4,36 @@ let users = [];
 async function fetchUsers() {
   try {
     const responce = await fetch(usersApi);
-    console.log(responce);
+    // console.log(responce);
 
     if (!responce.ok) {
       throw new Error("failed to fetch users");
     }
     users = await responce.json();
-    console.log("list of users", users);
+    // console.log("list of users", users);
     // USING LENGTH METHOD TO GET TOTAL USERS
     let userLength = users.length;
-    console.log(userLength);
+    // console.log(userLength);
 
     //  USING FOREACH METHOD TO RETURN NAMES
     users.forEach((user) => {
-      console.log("this is the username", user.name);
+      // console.log("this is the username", user.name);
     });
 
     //   GET ONLY USERNAME USING MAP
     const userNames = users.map((user) => user.name);
 
-    console.log("userNames", userNames);
+    // console.log("userNames", userNames);
 
     // FILTER USERS FROM GWENBOUROUGH
     const filteredUsers = users.filter(
       (user) => user.address.city === "McKenziehaven",
     );
-    console.log("filtered users", filteredUsers);
+    // console.log("filtered users", filteredUsers);
 
     // FIND A USER WITH ID 5
     const userId5 = users.find((user) => user.id === 5);
-    console.log("return a user whose id is 5", userId5);
+    // console.log("return a user whose id is 5", userId5);
     displayUsers();
   } catch (error) {
     console.error("Error:", error.message);
@@ -48,7 +48,7 @@ function displayUsers() {
   container.style.backgroundColor = " rgb(247, 244, 244)";
   container.style.padding = "1rem";
 
-  console.log("this is the container", container);
+  // console.log("this is the container", container);
   container.innerHTML = "";
 
   container.innerHTML = `
