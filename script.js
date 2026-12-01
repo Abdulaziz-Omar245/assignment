@@ -45,16 +45,16 @@ fetchUsers();
 function displayUsers() {
   const container = document.getElementById("users_container");
 
-  container.style.backgroundColor = " rgb(255, 255, 255)";
+  container.style.backgroundColor = " rgb(247, 244, 244)";
   container.style.padding = "1rem";
 
   console.log("this is the container", container);
-  container.innerHTML = ""
+  container.innerHTML = "";
 
   container.innerHTML = `
             <div class= "user_header">
             <p><strong>Name</strong></p>
-            <p><strong>Email</strong></p>
+             
             <p><strong>Phone</strong></p>
             <p><strong>City</strong></p>
             <p><strong>Company</strong></p>
@@ -65,19 +65,17 @@ function displayUsers() {
   users.forEach((user) => {
     container.innerHTML += `
         <div class="user_card">
-        <p>${user.name}</p>
+
+        <div>
+        <h3>${user.name}</h3>
         <p>${user.email} </p> 
+        </div>
+
         <p>${user.phone}</p>
         <p>${user.address.city} </p>
         <P>${user.company.name}</P>
         </div>
         `;
   });
-  // const cards = document.querySelectorAll(".user_card")
-  // cards.forEach(card => {
-  //   card.style.backgroundColor = "rgb(194, 191, 191)"
-  //   card.style.padding = "1rem"
-  //   card.style.margin = "1rem"
-  //   card.style.borderRadius = "1rem"
-  // })
+  ``;
 }

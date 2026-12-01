@@ -26,7 +26,7 @@ showMessage()
 let mainName = "John"
 
 function myMessage() {
-    mainName = "Bob"
+   let mainName = "Bob"
 
     let message = "Hello, " +mainName
     console.log(message)

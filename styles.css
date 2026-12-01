@@ -1,26 +1,44 @@
+.main_container {
+    background-color: rgb(253, 252, 252);
+    /* width: 50%;
+    margin: auto; */
+}
+
 #users_container {
-   
-    width: 90%;
-    margin: auto;
+   background-color: rgb(216, 215, 215);
+    
 }
 
 
 .user_header {
     display: flex;
-    /* align-items: flex-start; */
-    justify-content: space-around;
-    p {
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: rgb(238, 232, 232);
+    padding: 0.5rem;
+    
+    
+    /* p {
         font-size: 1.5rem;
-        font-
-    }
+        
+    } */
 }
 .user_card {
     display: flex;
     flex-direction: row;
-    background-color: rgb(255, 252, 252);
-    align-items: c;
-    justify-content: space-around;
+    /* background-color: rgb(255, 252, 252); */
+    align-items:center;
+    justify-content: space-between;
     padding: 1rem;
     /* margin: 1rem; */
     border-radius: 1rem;
+}
+.search_input {
+    width: 200px;
+    border: 2px solid rgb(233, 231, 231);
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin: 1rem;
+
+    
 }
