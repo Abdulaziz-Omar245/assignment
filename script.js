@@ -63,11 +63,11 @@ function displayUsers() {
         </div>
         `
     })
-    const cards = document.querySelectorAll(".user_card")
-    cards.forEach(card => {
-      card.style.backgroundColor = "rgb(194, 191, 191)"
-      card.style.padding = "1rem"
-      card.style.margin = "1rem"
-      card.style.borderRadius = "1rem"
-    })
+    // const cards = document.querySelectorAll(".user_card")
+    // cards.forEach(card => {
+    //   card.style.backgroundColor = "rgb(194, 191, 191)"
+    //   card.style.padding = "1rem"
+    //   card.style.margin = "1rem"
+    //   card.style.borderRadius = "1rem"
+    // })
 }
