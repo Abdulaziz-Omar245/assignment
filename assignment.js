@@ -84,3 +84,22 @@ function addNumbers(a,b) {
 let addition = sum(3,2)
 console.log(addition)
 
+// REMAINDER%
+console.log(5 % 2);
+
+// EXPONENTIATION
+console.log(2 ** 3);
+console.log(3 ** 3)
+
+// EXPONENTIATION
+console.log(2**2);
+console.log(4 ** 4);
+
+// USING SQUARE ROOTS
+console.log(225 **(1/2))
+console.log(81 ** (1/2))
+
+// USING CUBE ROOT
+
+console.log(27 ** (1/3))
+
