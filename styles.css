@@ -1,6 +1,8 @@
 .wrapper {
-/* width: 50%;
-margin: auto; */
+    /* display: flex; */
+    
+width: 80%;
+margin: auto;
 }
 
 .main_header {
