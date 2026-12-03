@@ -1,81 +1,324 @@
-const usersApi = "https://jsonplaceholder.typicode.com/users";
-let users = [];
+// let student1 = {
+//    id: 1,
+//    name: "John",
+//    age: 20,
+//    email: "john@gmail.com",
+//    course: "JavaScript",
+//    marks: 75
+// };
+// console.log(student1.name)
+// console.log(student1.email)
 
-async function fetchUsers() {
-  try {
-    const responce = await fetch(usersApi);
-    // console.log(responce);
+// //  UPDATING STUDENTS MARK
+// student1.marks = 85;
+// console.log(student1.marks)
+// student1.gender= "Male"
+// console.log(student1.gender)
 
-    if (!responce.ok) {
-      throw new Error("failed to fetch users");
-    }
-    users = await responce.json();
-    // console.log("list of users", users);
-    // USING LENGTH METHOD TO GET TOTAL USERS
-    let userLength = users.length;
-    // console.log(userLength);
+// student1.getDetails = function() {
+//     return student1.name + " " + student1.course
+// }
+// console.log(student1.getDetails());
 
-    //  USING FOREACH METHOD TO RETURN NAMES
-    users.forEach((user) => {
-      // console.log("this is the username", user.name);
-    });
+// let student2 = {
+//      id: 2,
+//    name: "Mary",
+//    age: 21,
+//    email: "mary@gmail.com",
+//    course: "Python",
+//    marks: 85
+// }
 
-    //   GET ONLY USERNAME USING MAP
-    const userNames = users.map((user) => user.name);
+// let student3 = {
+//      id: 3,
+//    name: "Abdul",
+//    age: 19,
+//    email: "abdul@gmail.com",
+//    course: "HTML",
+//    marks: 78
+// }
+// // ARRAY
 
-    // console.log("userNames", userNames);
+let students = [
+  { id: 1, name: "John", age: 20, marks: 75, course: "JavaScript" },
+  { id: 2, name: "Mary", age: 22, marks: 45, course: "HTML" },
+  { id: 3, name: "Peter", age: 19, marks: 85, course: "CSS" },
+];
+console.log(students);
 
-    // FILTER USERS FROM GWENBOUROUGH
-    const filteredUsers = users.filter(
-      (user) => user.address.city === "McKenziehaven",
-    );
-    // console.log("filtered users", filteredUsers);
+// students.forEach(function(student) {
+//     console.log( "using for each",  students)
+// })
 
-    // FIND A USER WITH ID 5
-    const userId5 = users.find((user) => user.id === 5);
-    // console.log("return a user whose id is 5", userId5);
-    displayUsers();
-  } catch (error) {
-    console.error("Error:", error.message);
-  }
-}
+// students.push({
+//     id: 6,
+//     name: "James",
+//     age: 20,
+//     marks: 90,
+//     course: "Python"
+// });
+// console.log( "adding students",  students)
 
-fetchUsers();
+// students.pop()
+// console.log( "removing students", students)
 
-function displayUsers() {
-  const container = document.getElementById("users_container");
+// // USING MAP
 
-  container.style.backgroundColor = " rgb(247, 244, 244)";
-  container.style.padding = "1rem";
+// let studentNames = students.map(function(student) {
+//     return student.name
+// })
 
-  // console.log("this is the container", container);
-  container.innerHTML = "";
+// console.log( "names of student", studentNames)
 
-  container.innerHTML = `
-            <div class= "user_header">
-            <p><strong>Name</strong></p>
-             
-            <p><strong>Phone</strong></p>
-            <p><strong>City</strong></p>
-            <p><strong>Company</strong></p>
-            
-            </div>
-            `;
+// // FILTER
 
-  users.forEach((user) => {
-    container.innerHTML += `
-        <div class="user_card">
+// let passedStudents = students.filter(function(student) {
+//     return student.marks >= 50;
+// })
+// console.log( "student who passed" , passedStudents)
 
-        <div>
-        <h3>${user.name}</h3>
-        <p>${user.email} </p> 
-        </div>
+// // USING ID
+// let foundStudents = students.find(function(student) {
+//     return student.id === 2;
+// })
+// console.log("finding students using id", foundStudents)
 
-        <p>${user.phone}</p>
-        <p>${user.address.city} </p>
-        <P>${user.company.name}</P>
-        </div>
+// // USING REDUCE
+// let totalMarks = students.reduce(function(total,student) {
+//     return total + student.marks
+// },0)
+// console.log("getting total marks", totalMarks)
+// //  CALCULATION AVERAGE MARKS
+// let averageMarks = totalMarks / students.length
+// console.log("getting average marks",averageMarks)
+
+// // OPERATORS
+// let student = {
+//     name:"John",
+//     age: 20,
+//     marks: 75
+// }
+
+// let passed = student.marks >= 50;
+// console.log(passed)
+
+// // ASSIGNING GRADE
+
+// // let grade;
+// if (student.marks >= 80 && student.marks <= 100) {
+//     grade = "A"
+// } else if (student.marks >=70 ) {
+//     grade = "B"
+// } else if (student.marks >= 60 ) {
+//     grade = "c"
+// } else if (student.marks >= 50 ) {
+//     grade = "D"
+// } else if ( student.marks <= 50 ) {
+//     grade = "E"
+// }
+// console.log("getting grade",  grade)
+
+// // SCHOLARSHIP
+// let studentObject = {
+//      id: 3,
+//    name: "Abdul",
+//    age: 19,
+//    email: "abdul@gmail.com",
+//    course: "HTML",
+//    marks: 78
+// }
+
+// let scholarship = student.marks >= 80 && student.age >= 18;
+// console.log(scholarship)
+
+// // SEARCH VALIDATION
+
+// let validateName = student.name != "";
+// console.log("check the boolean value" , validateName)
+
+// // USING REMINDER
+// // let studentId = 3
+// // if (studentId % 2 == 0) {
+// //     console.log("Even")
+// // } else {
+// //     console.log("Odd")
+// // }
+
+// let studentId = 2;
+
+// if (studentId % 2== 0) {
+//     console.log("Even")
+// } else {
+//     console.log("Odd")
+// }
+
+// // console.log(5%2)
+// // console.log(4%2)
+
+// // FUNCTIONS
+
+// // create an array where we will store the student object
+// let pupils = []
+
+// // create a function that will contain student object
+// function registerStudents(name,age,email,marks,course) {
+//      let student = {
+//         id:pupils.length + 1,
+//         name: name,
+//         age: age,
+//         email: email,
+//         marks: marks,
+//         course: course
+//      };
+//      pupils.push(student)
+// }
+// registerStudents("John",20,"john@gmail.com", 75, "Javascript")
+// registerStudents("Mary",22,"mary@gmail.com",85,"Python")
+// registerStudents("Abdul",22,"abdul@gmail.com",80,"HTML")
+// console.log(pupils)
+
+// // CREATING A FUNCTION CALCULATE AVERAGE
+// function calculateAverage() {
+//     let total = 0;
+//     pupils.forEach(function(student) {
+//         total = total + student.marks
+//     })
+//     return total / pupils.length
+// }
+// console.log(calculateAverage())
+
+// function calculateGrade(marks) {
+//     if (marks >= 80) {
+//         return "A"
+//     }else if (marks >=70) {
+//         return "B"
+//     } else if ( marks >=60) {
+//         return "C"
+//     }else if (marks >=50) {
+//         return "D"
+//     }else if (marks <50) {
+//         return "E"
+//     }
+// }
+// console.log(calculateGrade(49))
+
+// function deleteStudent(id) {
+//     let index = pupils.findIndex(function(student) {
+//         return student.id === id
+//     })
+//     if (index !== -1) {
+//         pupils.splice(1,1)
+//     }
+// }
+// deleteStudent(2)
+// console.log(pupils)
+function displayStudents(studentlist = students) {
+  let studentBody = document.getElementById("studentBody");
+
+  studentBody.innerHTML = "";
+
+  studentlist.forEach((student) => {
+    let row = document.createElement("tr");
+    row.innerHTML = `
+        <td>${student.id}</td>
+        <td><img src="${student.photo}" class="student_photo"></td>
+        <td>${student.name}</td>
+        <td>${student.age}</td>
+        <td>${student.email}</td>
+        <td>${student.course}</td>
+        <td>${student.marks}</td>
+        <td class="${student.marks >= 50 ? "passed" : "failed"}">
+        ${student.marks >= 50 ? "Passed" : "Failed"}
+        </td>   
+        <td>${student.action}</td>
+        <Img src="icons8-edit-pencil-24.png" alt="Edit">
+        <img src="icons8-delete-16.png alt="Delete onclick="deleteStudent(${student.id})">
+        </td>
+        
         `;
+    studentBody.appendChild(row);
   });
-  ``;
 }
+
+function updateStatistics() {
+  let total = students.length;
+  let totalMarks = students.reduce((sum, student) => sum + student.marks, 0);
+  let average = totalMarks / total;
+
+  let passed = students.filter((student) => student.marks >= 50).length;
+
+  let failed = students.filter((student) => student.marks < 50).length;
+
+  document.getElementById("totalStudents").textContent = total;
+  document.getElementById("averageMarks").textContent =
+    average.toFixed(1) + "%";
+  document.getElementById("passedStudents").textContent = passed;
+  document.getElementById("failedStudents").textContent = failed;
+}
+function searchStudents() {
+  let searchValue = document.getElementById("searchinput").value;
+  searchValue = searchValue.toLowerCase();
+
+  let filteredStudents = students.filter((student) =>
+    student.name.toLowerCase().includes(searchValue),
+  );
+  displayStudents(filteredStudents);
+}
+document
+  .getElementById("searchinput")
+  .addEventListener("input", searchStudents);
+
+function registerStudents() {
+  console.log("Register function is running!");
+  let name = document.getElementById("studentName").value;
+  let email = document.getElementById("email").value;
+  let course = document.getElementById("course").value;
+  let marks = document.getElementById("marks").value;
+
+  let student = {
+    id: students.length + 1,
+    name: name,
+    age: Number(age),
+    email: email,
+    course: course,
+    marks: Number(marks),
+  };
+  students.push(student);
+  // console.log(students);
+
+  displayStudents();
+  updateStatistics();
+  document.getElementById("registrationForm").reset();
+}
+document
+  .getElementById("registrationForm")
+  .addEventListener("submit", function (event) {
+    event.preventDefault();
+    registerStudents();
+  });
+
+function deleteStudent(id) {
+  let index = students.findIndex((student) => student.id === id);
+  students.splice(index, 1);
+
+  displayStudents();
+  updateStatistics();
+}
+
+fetch("https://dummyjson.com/users?limit=10")
+  .then((response) => response.json())
+  .then((data) => {
+    students = data.users.map((user) => ({
+      id: user.id,
+      name: user.firstName + " " + user.lastName,
+      age: user.age,
+      email: user.email,
+      photo: user.image,
+      course: "JavaScript",
+      marks: 75,
+    }));
+
+    displayStudents();
+    updateStatistics();
+  })
+  .catch((error) => console.log("Error:", error));
