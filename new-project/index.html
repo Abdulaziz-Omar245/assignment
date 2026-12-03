@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Student Management System</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- first header -->
+      <header class="main_header">
+        <div class="logo">
+          <img src="icons8-graduation-cap-48.png" alt="logo" />
+          <h2>Nexagen Academy</h2>
+        </div>
+
+        <div class="nav">
+          <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#students">Students</a></li>
+            <li><a href="#analytics">Analytics</a></li>
+          </ul>
+        </div>
+
+        <div class="profile">
+          <img src="icons8-circled-a-50.png" alt="logo" />
+        </div>
+      </header>
+
+      <main>
+        <section class="Dashboard" id="dashboard">
+          <div class="dashboard_intro">
+            <h1>
+              Student Management <br />
+              System
+            </h1>
+
+            <p>
+              Manage students,track perfomances and <br />
+              view class statistics
+            </p>
+
+            <img src="" alt="" />
+
+            <div class="dashboard_cards">
+              <div class="dashboard_card_1">
+                <img src="icons8-users-48.png" alt="image" />
+                <p id="totalStudents">0</p>
+                <h3>Total students</h3>
+              </div>
+
+              <div class="dashboard_card_2">
+                <img src="icons8-trophy-48.png" alt="image" />
+                <p id="averageMarks">0%</p>
+                <h3>Average Marks</h3>
+              </div>
+
+              <div class="dashboard_card_3">
+                <img src="icons8-verified-account-24.png" alt="image" />
+                <p id="passedStudents">0</p>
+                <h3>Passed</h3>
+              </div>
+
+              <div class="dashboard_card_4">
+                <img src="icons8-x-24.png" alt="image" />
+                <p id="failedStudents">0</p>
+                <h3>Failed</h3>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <form class="form" id="registrationForm">
+            <div class="details">
+              <div class="register">
+                <img src="icons8-add-user-male-50.png" alt="image" />
+                <h2>Register New Student</h2>
+              </div>
+
+              <div class="profile">
+                <img
+                  src="fajar-herlambang-studio-je3Utf_2wgc-unsplash.jpg"
+                  alt="profile"
+                />
+                <button>
+                  <!-- <img src="icons8-photo-gallery-24 (1).png" alt="image"> -->
+                  <p>Choose Photo</p>
+                </button>
+              </div>
+            </div>
+
+            <div class="form_1">
+              <div class="form_row">
+                <label for="studentName">Student Name</label>
+                <input
+                  type="text"
+                  id="studentName"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form_row">
+                <label for="age">Age</label>
+                <input
+                  type="number"
+                  id="age"
+                  placeholder="Enter your age"
+                  required
+                />
+              </div>
+
+              <div class="form_row">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="form_row">
+                <label for="course">Course</label>
+                <input
+                  type="text"
+                  name="course"
+                  id="course"
+                  placeholder="Enter your course"
+                  required
+                />
+              </div>
+
+              <div class="form_row">
+                <label for="marks">Marks</label>
+                <input
+                  type="number"
+                  id="marks"
+                  placeholder="Enter your marks"
+                  required
+                />
+              </div>
+              <button type="submit">
+                <p>Register Student</p>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section class="student" id="students">
+          <div class="students_container">
+            <div class="students_heading">
+              <img src="icons8-users-48 (1).png" alt="image" />
+              <h2>Student Records</h2>
+            </div>
+            
+            <div class="search">
+              <!-- <img src="icons8-search-24.png" alt="image"> -->
+              <input type="text" id="searchinput" placeholder="Search by name..." />
+            </div>
+            <div class="table_container">
+              <table id="studentTable">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Photo</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Marks</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="studentBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="analytics" id="analytics">
+          <div class="analytics_container">
+            <div class="heading_container">
+              <img src="icons8-graph-48.png" alt="image" />
+              <h2>Perfomance Overview</h2>
+            </div>
+
+            <div class="perfomance_container">
+              <div class="perfomance_chart">
+                <div class="chart_text">
+                  <h3>80%</h3>
+                  <p>Pass Rate</p>
+                </div>
+              </div>
+              <div class="scale">
+                <span>🟢</span>
+                <p>Passed</p>
+
+                <span>🔴</span>
+                <p>Failed</p>
+              </div>
+            </div>
+            
+            <div class="grade_distribution">
+              <h3>Grade Distribution</h3>
+
+              <div class="grade_chart">
+
+                <div class="grade_column">
+                  <span id="gradeAValue"></span>
+                  <div class="grade_bar grade_a" id="gradeA" ></div>
+                  <span>A</span>
+                </div>
+
+                    <div class="grade_column">
+                  <span id="gradeBValue"></span>
+                  <div class="grade_bar grade_b" id="gradeB" ></div>
+                  <span>B</span>
+                </div>
+
+                    <div class="grade_column">
+                  <span id="gradeCValue"></span>
+                  <div class="grade_bar grade_c" id="gradeC" ></div>
+                  <span>C</span>
+
+                </div>
+                </div>
+
+          </div>
+        </section>
+
+       
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

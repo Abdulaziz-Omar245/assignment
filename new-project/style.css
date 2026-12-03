@@ -1,0 +1,416 @@
+.wrapper {
+/* width: 50%;
+margin: auto; */
+}
+
+.main_header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(47, 51, 99);
+    padding: 1rem;
+}
+.logo {
+    display: flex;
+    gap: 2rem;
+    
+    img {
+        width: 80px;
+        height: 70px;
+    }
+}
+.nav ul {
+   display: flex;
+   /* background-color: red; */
+   justify-content: space-evenly;
+   /* align-items: center; */
+   list-style: none;
+   width: 600px;  
+   
+   li a {
+    color: white;
+    /* list-style: none; */
+    text-decoration: none;
+   }
+}
+.profile img {
+    color: white;
+    
+    
+}
+.dashboard_cards {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+.dashboard_card_1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    width: 200px;
+    /* padding: 1rem; */
+}
+.dashboard_card_2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(156, 245, 156);
+    width: 200px;
+}
+.dashboard_card_3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    background-color: rgb(172, 91, 172);
+    width: 200px;
+}
+.dashboard_card_4 {
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    background-color: rgb(235, 104, 104);
+    width: 200px;
+    
+}
+
+
+.form {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+margin-top: 2rem;
+}
+.register {
+    display: flex;
+    gap: 1rem;
+}
+.profile {
+    display: flex;
+    flex-direction: column;
+    
+}
+.profile img {
+    width: 200px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+.profile button {
+    background-image: url(icons8-photo-gallery-48.png);
+    background-repeat: no-repeat;
+    /* padding-left: 3rem; */
+    background-position: 1.2rem center;
+    background-size: 2rem;
+    width: 200px;
+    border: 2px solid rgb(168, 168, 241);
+    border-radius: 1rem;
+    
+    p {
+        color: blue;
+    }
+}
+.form_1{
+    margin: 2rem;
+    width: 100%;
+    /* width: 100px; */
+}
+
+.form_row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    /* color: red; */
+    margin: 2rem; 
+}
+
+.form_row input {
+   border-radius: 1rem;
+   border: 2px solid rgb(238, 236, 236);
+   padding: 0.5rem;
+}
+.form_row label {
+    width: 120px;
+    
+}
+.form button {
+    background-image: url(icons8-add-user-male-50.png);
+    background-repeat: no-repeat;
+    background-size: 2rem;
+    background-position: 1.2rem center;
+   display: block;
+   margin: 1.5rem  auto 0;
+   width: 30%;
+  padding-right: 2rem;
+  background-color: rgb(50, 50, 231);
+  border: none;
+  border-radius: 1rem;
+}
+
+.students_heading {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.search input {
+    padding-left: 3rem;
+    background-image: url(icons8-search-24.png);
+    background-position: 1.2rem center;
+    background-size: 1rem;
+    background-repeat: no-repeat;
+    border: 2px solid rgb(214, 214, 214);
+}
+
+.table_container {
+    width: 100%;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    /* table-layout: auto; */
+    margin-bottom: 2rem;
+}
+tbody tr {
+    border-bottom: 1px solid #eeeeee;
+}
+th,
+td {
+    padding: 1rem;
+    text-align: left;
+}
+tbody img {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    
+}
+.action_icon {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.pass {
+   background-color: rgb(147, 230, 147);
+   border-radius: 1rem;
+   padding: 0.5rem 0.8rem;
+   font-size: 0.75rem;
+   
+}
+.fail {
+    background-color: rgb(235, 149, 149);
+    border-radius: 1rem;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.75rem;
+}
+.heading_container {
+    display: flex;
+    gap: 2rem;
+}
+.perfomance_container {
+    
+}
+
+.perfomance_chart {
+    width: 12rem;
+    height: 12rem;
+    border-radius: 50%;
+    background: conic-gradient(
+        #22c55e 0% 80%,
+        #ef4444 80% 100%
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.chart_text {
+    width: 8rem;
+    height: 8rem;
+    background-color: white;
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.scale {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+
+}
+.grade_chart {
+    width: 100%;
+    height: 14rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-end;
+    border-bottom: 1px solid #ddd;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+.grade_column {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+.grade_bar {
+    width: 3rem;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+.grade_a {
+    background-color: #2875ed;
+    height: 40%;
+}
+
+.grade_b {
+    background-color: #20b47c;
+    height: 40%;
+}
+.grade_c {
+    background-color: #f59a19;
+    height: 20%;
+}
+.grade_column span {
+    font-size: 0.875rem;
+    color: #555;
+}
+.passed {
+    color: rgb(255, 255, 255);
+    background-color: #6dee74;
+}
+.failed {
+    color: red;
+    background-color: #fee2e2;
+}
+
+/* TABLET AND BELOW */
+@media screen and (max-width: 768px) {
+
+    .wrapper {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .main_header {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .nav ul {
+        width: 100%;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .dashboard_cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .registration_form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form {
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .table_container {
+        overflow-x: auto;
+    }
+
+    .analytics_container {
+        width: 100%;
+    }
+
+    /* PHONE ONLY */
+    @media screen and (max-width: 480px) {
+
+        .main_header {
+            padding: 0.5rem;
+        }
+
+        .logo {
+            gap: 0.5rem;
+        }
+
+        .logo img {
+            width: 3rem;
+            height: 3rem;
+        }
+
+        .nav ul {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .dashboard_cards {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .dashboard_card_1,
+        .dashboard_card_2,
+        .dashboard_card_3,
+        .dashboard_card_4 {
+            width: 100%;
+        }
+
+        .form_row {
+            flex-direction: column;
+            align-items: flex-start;
+            margin: 1rem 0;
+            gap: 0.5rem;
+        }
+
+        .form_row input {
+            width: 100%;
+        }
+
+        .details {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .details .profile img {
+            max-width: 10rem;
+        }
+
+        .perfomance_container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .grade_chart {
+            gap: 1rem;
+        }
+
+        .grade_bar {
+            width: 2rem;
+        }
+
+        .table_container {
+            overflow-x: auto;
+        }
+    }
+}
+
+.student_photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
